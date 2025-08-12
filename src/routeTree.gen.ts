@@ -14,17 +14,17 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as UseOptionalChar123LocaleChar125IndexRouteImport } from './routes/use-optional/{-$locale}.index'
 import { Route as NotUseOptionalLocaleIndexRouteImport } from './routes/not-use-optional/$locale.index'
 import { Route as UseOptionalChar123LocaleChar125TenantIdIndexRouteImport } from './routes/use-optional/{-$locale}.$tenantId.index'
-import { Route as NotUseOptionalLocaleTennantIdIndexRouteImport } from './routes/not-use-optional/$locale.$tennantId.index'
+import { Route as NotUseOptionalLocaleTenantIdIndexRouteImport } from './routes/not-use-optional/$locale.$tenantId.index'
 import { Route as UseOptionalChar123LocaleChar125TenantIdAuthRouteImport } from './routes/use-optional/{-$locale}.$tenantId._auth'
-import { Route as NotUseOptionalLocaleTennantIdAuthRouteImport } from './routes/not-use-optional/$locale.$tennantId._auth'
+import { Route as NotUseOptionalLocaleTenantIdAuthRouteImport } from './routes/not-use-optional/$locale.$tenantId._auth'
 import { Route as UseOptionalChar123LocaleChar125TenantIdAuthSettingsRouteImport } from './routes/use-optional/{-$locale}.$tenantId._auth.settings'
-import { Route as NotUseOptionalLocaleTennantIdAuthSettingsRouteImport } from './routes/not-use-optional/$locale.$tennantId._auth.settings'
+import { Route as NotUseOptionalLocaleTenantIdAuthSettingsRouteImport } from './routes/not-use-optional/$locale.$tenantId._auth.settings'
 
 const UseOptionalChar123LocaleChar125TenantIdRouteImport = createFileRoute(
   '/use-optional/{-$locale}/$tenantId',
 )()
-const NotUseOptionalLocaleTennantIdRouteImport = createFileRoute(
-  '/not-use-optional/$locale/$tennantId',
+const NotUseOptionalLocaleTenantIdRouteImport = createFileRoute(
+  '/not-use-optional/$locale/$tenantId',
 )()
 
 const UseOptionalChar123LocaleChar125TenantIdRoute =
@@ -33,10 +33,10 @@ const UseOptionalChar123LocaleChar125TenantIdRoute =
     path: '/use-optional/{-$locale}/$tenantId',
     getParentRoute: () => rootRouteImport,
   } as any)
-const NotUseOptionalLocaleTennantIdRoute =
-  NotUseOptionalLocaleTennantIdRouteImport.update({
-    id: '/not-use-optional/$locale/$tennantId',
-    path: '/not-use-optional/$locale/$tennantId',
+const NotUseOptionalLocaleTenantIdRoute =
+  NotUseOptionalLocaleTenantIdRouteImport.update({
+    id: '/not-use-optional/$locale/$tenantId',
+    path: '/not-use-optional/$locale/$tenantId',
     getParentRoute: () => rootRouteImport,
   } as any)
 const UseOptionalChar123LocaleChar125IndexRoute =
@@ -57,21 +57,21 @@ const UseOptionalChar123LocaleChar125TenantIdIndexRoute =
     path: '/',
     getParentRoute: () => UseOptionalChar123LocaleChar125TenantIdRoute,
   } as any)
-const NotUseOptionalLocaleTennantIdIndexRoute =
-  NotUseOptionalLocaleTennantIdIndexRouteImport.update({
+const NotUseOptionalLocaleTenantIdIndexRoute =
+  NotUseOptionalLocaleTenantIdIndexRouteImport.update({
     id: '/',
     path: '/',
-    getParentRoute: () => NotUseOptionalLocaleTennantIdRoute,
+    getParentRoute: () => NotUseOptionalLocaleTenantIdRoute,
   } as any)
 const UseOptionalChar123LocaleChar125TenantIdAuthRoute =
   UseOptionalChar123LocaleChar125TenantIdAuthRouteImport.update({
     id: '/_auth',
     getParentRoute: () => UseOptionalChar123LocaleChar125TenantIdRoute,
   } as any)
-const NotUseOptionalLocaleTennantIdAuthRoute =
-  NotUseOptionalLocaleTennantIdAuthRouteImport.update({
+const NotUseOptionalLocaleTenantIdAuthRoute =
+  NotUseOptionalLocaleTenantIdAuthRouteImport.update({
     id: '/_auth',
-    getParentRoute: () => NotUseOptionalLocaleTennantIdRoute,
+    getParentRoute: () => NotUseOptionalLocaleTenantIdRoute,
   } as any)
 const UseOptionalChar123LocaleChar125TenantIdAuthSettingsRoute =
   UseOptionalChar123LocaleChar125TenantIdAuthSettingsRouteImport.update({
@@ -79,42 +79,42 @@ const UseOptionalChar123LocaleChar125TenantIdAuthSettingsRoute =
     path: '/settings',
     getParentRoute: () => UseOptionalChar123LocaleChar125TenantIdAuthRoute,
   } as any)
-const NotUseOptionalLocaleTennantIdAuthSettingsRoute =
-  NotUseOptionalLocaleTennantIdAuthSettingsRouteImport.update({
+const NotUseOptionalLocaleTenantIdAuthSettingsRoute =
+  NotUseOptionalLocaleTenantIdAuthSettingsRouteImport.update({
     id: '/settings',
     path: '/settings',
-    getParentRoute: () => NotUseOptionalLocaleTennantIdAuthRoute,
+    getParentRoute: () => NotUseOptionalLocaleTenantIdAuthRoute,
   } as any)
 
 export interface FileRoutesByFullPath {
   '/not-use-optional/$locale': typeof NotUseOptionalLocaleIndexRoute
   '/use-optional/{-$locale}': typeof UseOptionalChar123LocaleChar125IndexRoute
-  '/not-use-optional/$locale/$tennantId': typeof NotUseOptionalLocaleTennantIdAuthRouteWithChildren
+  '/not-use-optional/$locale/$tenantId': typeof NotUseOptionalLocaleTenantIdAuthRouteWithChildren
   '/use-optional/{-$locale}/$tenantId': typeof UseOptionalChar123LocaleChar125TenantIdAuthRouteWithChildren
-  '/not-use-optional/$locale/$tennantId/': typeof NotUseOptionalLocaleTennantIdIndexRoute
+  '/not-use-optional/$locale/$tenantId/': typeof NotUseOptionalLocaleTenantIdIndexRoute
   '/use-optional/{-$locale}/$tenantId/': typeof UseOptionalChar123LocaleChar125TenantIdIndexRoute
-  '/not-use-optional/$locale/$tennantId/settings': typeof NotUseOptionalLocaleTennantIdAuthSettingsRoute
+  '/not-use-optional/$locale/$tenantId/settings': typeof NotUseOptionalLocaleTenantIdAuthSettingsRoute
   '/use-optional/{-$locale}/$tenantId/settings': typeof UseOptionalChar123LocaleChar125TenantIdAuthSettingsRoute
 }
 export interface FileRoutesByTo {
   '/not-use-optional/$locale': typeof NotUseOptionalLocaleIndexRoute
   '/use-optional/{-$locale}': typeof UseOptionalChar123LocaleChar125IndexRoute
-  '/not-use-optional/$locale/$tennantId': typeof NotUseOptionalLocaleTennantIdIndexRoute
+  '/not-use-optional/$locale/$tenantId': typeof NotUseOptionalLocaleTenantIdIndexRoute
   '/use-optional/{-$locale}/$tenantId': typeof UseOptionalChar123LocaleChar125TenantIdIndexRoute
-  '/not-use-optional/$locale/$tennantId/settings': typeof NotUseOptionalLocaleTennantIdAuthSettingsRoute
+  '/not-use-optional/$locale/$tenantId/settings': typeof NotUseOptionalLocaleTenantIdAuthSettingsRoute
   '/use-optional/{-$locale}/$tenantId/settings': typeof UseOptionalChar123LocaleChar125TenantIdAuthSettingsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/not-use-optional/$locale/': typeof NotUseOptionalLocaleIndexRoute
   '/use-optional/{-$locale}/': typeof UseOptionalChar123LocaleChar125IndexRoute
-  '/not-use-optional/$locale/$tennantId': typeof NotUseOptionalLocaleTennantIdRouteWithChildren
-  '/not-use-optional/$locale/$tennantId/_auth': typeof NotUseOptionalLocaleTennantIdAuthRouteWithChildren
+  '/not-use-optional/$locale/$tenantId': typeof NotUseOptionalLocaleTenantIdRouteWithChildren
+  '/not-use-optional/$locale/$tenantId/_auth': typeof NotUseOptionalLocaleTenantIdAuthRouteWithChildren
   '/use-optional/{-$locale}/$tenantId': typeof UseOptionalChar123LocaleChar125TenantIdRouteWithChildren
   '/use-optional/{-$locale}/$tenantId/_auth': typeof UseOptionalChar123LocaleChar125TenantIdAuthRouteWithChildren
-  '/not-use-optional/$locale/$tennantId/': typeof NotUseOptionalLocaleTennantIdIndexRoute
+  '/not-use-optional/$locale/$tenantId/': typeof NotUseOptionalLocaleTenantIdIndexRoute
   '/use-optional/{-$locale}/$tenantId/': typeof UseOptionalChar123LocaleChar125TenantIdIndexRoute
-  '/not-use-optional/$locale/$tennantId/_auth/settings': typeof NotUseOptionalLocaleTennantIdAuthSettingsRoute
+  '/not-use-optional/$locale/$tenantId/_auth/settings': typeof NotUseOptionalLocaleTenantIdAuthSettingsRoute
   '/use-optional/{-$locale}/$tenantId/_auth/settings': typeof UseOptionalChar123LocaleChar125TenantIdAuthSettingsRoute
 }
 export interface FileRouteTypes {
@@ -122,38 +122,38 @@ export interface FileRouteTypes {
   fullPaths:
     | '/not-use-optional/$locale'
     | '/use-optional/{-$locale}'
-    | '/not-use-optional/$locale/$tennantId'
+    | '/not-use-optional/$locale/$tenantId'
     | '/use-optional/{-$locale}/$tenantId'
-    | '/not-use-optional/$locale/$tennantId/'
+    | '/not-use-optional/$locale/$tenantId/'
     | '/use-optional/{-$locale}/$tenantId/'
-    | '/not-use-optional/$locale/$tennantId/settings'
+    | '/not-use-optional/$locale/$tenantId/settings'
     | '/use-optional/{-$locale}/$tenantId/settings'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/not-use-optional/$locale'
     | '/use-optional/{-$locale}'
-    | '/not-use-optional/$locale/$tennantId'
+    | '/not-use-optional/$locale/$tenantId'
     | '/use-optional/{-$locale}/$tenantId'
-    | '/not-use-optional/$locale/$tennantId/settings'
+    | '/not-use-optional/$locale/$tenantId/settings'
     | '/use-optional/{-$locale}/$tenantId/settings'
   id:
     | '__root__'
     | '/not-use-optional/$locale/'
     | '/use-optional/{-$locale}/'
-    | '/not-use-optional/$locale/$tennantId'
-    | '/not-use-optional/$locale/$tennantId/_auth'
+    | '/not-use-optional/$locale/$tenantId'
+    | '/not-use-optional/$locale/$tenantId/_auth'
     | '/use-optional/{-$locale}/$tenantId'
     | '/use-optional/{-$locale}/$tenantId/_auth'
-    | '/not-use-optional/$locale/$tennantId/'
+    | '/not-use-optional/$locale/$tenantId/'
     | '/use-optional/{-$locale}/$tenantId/'
-    | '/not-use-optional/$locale/$tennantId/_auth/settings'
+    | '/not-use-optional/$locale/$tenantId/_auth/settings'
     | '/use-optional/{-$locale}/$tenantId/_auth/settings'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   NotUseOptionalLocaleIndexRoute: typeof NotUseOptionalLocaleIndexRoute
   UseOptionalChar123LocaleChar125IndexRoute: typeof UseOptionalChar123LocaleChar125IndexRoute
-  NotUseOptionalLocaleTennantIdRoute: typeof NotUseOptionalLocaleTennantIdRouteWithChildren
+  NotUseOptionalLocaleTenantIdRoute: typeof NotUseOptionalLocaleTenantIdRouteWithChildren
   UseOptionalChar123LocaleChar125TenantIdRoute: typeof UseOptionalChar123LocaleChar125TenantIdRouteWithChildren
 }
 
@@ -166,11 +166,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UseOptionalChar123LocaleChar125TenantIdRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/not-use-optional/$locale/$tennantId': {
-      id: '/not-use-optional/$locale/$tennantId'
-      path: '/not-use-optional/$locale/$tennantId'
-      fullPath: '/not-use-optional/$locale/$tennantId'
-      preLoaderRoute: typeof NotUseOptionalLocaleTennantIdRouteImport
+    '/not-use-optional/$locale/$tenantId': {
+      id: '/not-use-optional/$locale/$tenantId'
+      path: '/not-use-optional/$locale/$tenantId'
+      fullPath: '/not-use-optional/$locale/$tenantId'
+      preLoaderRoute: typeof NotUseOptionalLocaleTenantIdRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/use-optional/{-$locale}/': {
@@ -194,12 +194,12 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UseOptionalChar123LocaleChar125TenantIdIndexRouteImport
       parentRoute: typeof UseOptionalChar123LocaleChar125TenantIdRoute
     }
-    '/not-use-optional/$locale/$tennantId/': {
-      id: '/not-use-optional/$locale/$tennantId/'
+    '/not-use-optional/$locale/$tenantId/': {
+      id: '/not-use-optional/$locale/$tenantId/'
       path: '/'
-      fullPath: '/not-use-optional/$locale/$tennantId/'
-      preLoaderRoute: typeof NotUseOptionalLocaleTennantIdIndexRouteImport
-      parentRoute: typeof NotUseOptionalLocaleTennantIdRoute
+      fullPath: '/not-use-optional/$locale/$tenantId/'
+      preLoaderRoute: typeof NotUseOptionalLocaleTenantIdIndexRouteImport
+      parentRoute: typeof NotUseOptionalLocaleTenantIdRoute
     }
     '/use-optional/{-$locale}/$tenantId/_auth': {
       id: '/use-optional/{-$locale}/$tenantId/_auth'
@@ -208,12 +208,12 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UseOptionalChar123LocaleChar125TenantIdAuthRouteImport
       parentRoute: typeof UseOptionalChar123LocaleChar125TenantIdRoute
     }
-    '/not-use-optional/$locale/$tennantId/_auth': {
-      id: '/not-use-optional/$locale/$tennantId/_auth'
-      path: '/not-use-optional/$locale/$tennantId'
-      fullPath: '/not-use-optional/$locale/$tennantId'
-      preLoaderRoute: typeof NotUseOptionalLocaleTennantIdAuthRouteImport
-      parentRoute: typeof NotUseOptionalLocaleTennantIdRoute
+    '/not-use-optional/$locale/$tenantId/_auth': {
+      id: '/not-use-optional/$locale/$tenantId/_auth'
+      path: '/not-use-optional/$locale/$tenantId'
+      fullPath: '/not-use-optional/$locale/$tenantId'
+      preLoaderRoute: typeof NotUseOptionalLocaleTenantIdAuthRouteImport
+      parentRoute: typeof NotUseOptionalLocaleTenantIdRoute
     }
     '/use-optional/{-$locale}/$tenantId/_auth/settings': {
       id: '/use-optional/{-$locale}/$tenantId/_auth/settings'
@@ -222,47 +222,47 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UseOptionalChar123LocaleChar125TenantIdAuthSettingsRouteImport
       parentRoute: typeof UseOptionalChar123LocaleChar125TenantIdAuthRoute
     }
-    '/not-use-optional/$locale/$tennantId/_auth/settings': {
-      id: '/not-use-optional/$locale/$tennantId/_auth/settings'
+    '/not-use-optional/$locale/$tenantId/_auth/settings': {
+      id: '/not-use-optional/$locale/$tenantId/_auth/settings'
       path: '/settings'
-      fullPath: '/not-use-optional/$locale/$tennantId/settings'
-      preLoaderRoute: typeof NotUseOptionalLocaleTennantIdAuthSettingsRouteImport
-      parentRoute: typeof NotUseOptionalLocaleTennantIdAuthRoute
+      fullPath: '/not-use-optional/$locale/$tenantId/settings'
+      preLoaderRoute: typeof NotUseOptionalLocaleTenantIdAuthSettingsRouteImport
+      parentRoute: typeof NotUseOptionalLocaleTenantIdAuthRoute
     }
   }
 }
 
-interface NotUseOptionalLocaleTennantIdAuthRouteChildren {
-  NotUseOptionalLocaleTennantIdAuthSettingsRoute: typeof NotUseOptionalLocaleTennantIdAuthSettingsRoute
+interface NotUseOptionalLocaleTenantIdAuthRouteChildren {
+  NotUseOptionalLocaleTenantIdAuthSettingsRoute: typeof NotUseOptionalLocaleTenantIdAuthSettingsRoute
 }
 
-const NotUseOptionalLocaleTennantIdAuthRouteChildren: NotUseOptionalLocaleTennantIdAuthRouteChildren =
+const NotUseOptionalLocaleTenantIdAuthRouteChildren: NotUseOptionalLocaleTenantIdAuthRouteChildren =
   {
-    NotUseOptionalLocaleTennantIdAuthSettingsRoute:
-      NotUseOptionalLocaleTennantIdAuthSettingsRoute,
+    NotUseOptionalLocaleTenantIdAuthSettingsRoute:
+      NotUseOptionalLocaleTenantIdAuthSettingsRoute,
   }
 
-const NotUseOptionalLocaleTennantIdAuthRouteWithChildren =
-  NotUseOptionalLocaleTennantIdAuthRoute._addFileChildren(
-    NotUseOptionalLocaleTennantIdAuthRouteChildren,
+const NotUseOptionalLocaleTenantIdAuthRouteWithChildren =
+  NotUseOptionalLocaleTenantIdAuthRoute._addFileChildren(
+    NotUseOptionalLocaleTenantIdAuthRouteChildren,
   )
 
-interface NotUseOptionalLocaleTennantIdRouteChildren {
-  NotUseOptionalLocaleTennantIdAuthRoute: typeof NotUseOptionalLocaleTennantIdAuthRouteWithChildren
-  NotUseOptionalLocaleTennantIdIndexRoute: typeof NotUseOptionalLocaleTennantIdIndexRoute
+interface NotUseOptionalLocaleTenantIdRouteChildren {
+  NotUseOptionalLocaleTenantIdAuthRoute: typeof NotUseOptionalLocaleTenantIdAuthRouteWithChildren
+  NotUseOptionalLocaleTenantIdIndexRoute: typeof NotUseOptionalLocaleTenantIdIndexRoute
 }
 
-const NotUseOptionalLocaleTennantIdRouteChildren: NotUseOptionalLocaleTennantIdRouteChildren =
+const NotUseOptionalLocaleTenantIdRouteChildren: NotUseOptionalLocaleTenantIdRouteChildren =
   {
-    NotUseOptionalLocaleTennantIdAuthRoute:
-      NotUseOptionalLocaleTennantIdAuthRouteWithChildren,
-    NotUseOptionalLocaleTennantIdIndexRoute:
-      NotUseOptionalLocaleTennantIdIndexRoute,
+    NotUseOptionalLocaleTenantIdAuthRoute:
+      NotUseOptionalLocaleTenantIdAuthRouteWithChildren,
+    NotUseOptionalLocaleTenantIdIndexRoute:
+      NotUseOptionalLocaleTenantIdIndexRoute,
   }
 
-const NotUseOptionalLocaleTennantIdRouteWithChildren =
-  NotUseOptionalLocaleTennantIdRoute._addFileChildren(
-    NotUseOptionalLocaleTennantIdRouteChildren,
+const NotUseOptionalLocaleTenantIdRouteWithChildren =
+  NotUseOptionalLocaleTenantIdRoute._addFileChildren(
+    NotUseOptionalLocaleTenantIdRouteChildren,
   )
 
 interface UseOptionalChar123LocaleChar125TenantIdAuthRouteChildren {
@@ -302,8 +302,8 @@ const rootRouteChildren: RootRouteChildren = {
   NotUseOptionalLocaleIndexRoute: NotUseOptionalLocaleIndexRoute,
   UseOptionalChar123LocaleChar125IndexRoute:
     UseOptionalChar123LocaleChar125IndexRoute,
-  NotUseOptionalLocaleTennantIdRoute:
-    NotUseOptionalLocaleTennantIdRouteWithChildren,
+  NotUseOptionalLocaleTenantIdRoute:
+    NotUseOptionalLocaleTenantIdRouteWithChildren,
   UseOptionalChar123LocaleChar125TenantIdRoute:
     UseOptionalChar123LocaleChar125TenantIdRouteWithChildren,
 }
